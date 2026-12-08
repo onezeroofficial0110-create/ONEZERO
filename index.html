@@ -1,89 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="OneZero Studios — Do zero às possibilidades. Jogos, aplicativos e experiências digitais.">
-  <title>OneZero Studios — Do zero às possibilidades</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="ONEZERO Studios — estúdio independente. Conheça RacingLegacy, baixe a versão Android e acompanhe o desenvolvimento.">
+  <meta property="og:title" content="ONEZERO Studios — Criando novas possibilidades">
+  <meta property="og:description" content="Conheça RacingLegacy, acompanhe o desenvolvimento e faça parte da comunidade ONEZERO.">
+  <meta property="og:type" content="website">
+  <title>ONEZERO Studios — Criando novas possibilidades</title>
   <link rel="icon" href="assets/logos/onezero-mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/racinglegacy-icon.webp">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="topline"></div>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="OneZero Studios - início">
+    <a class="brand" href="#inicio" aria-label="ONEZERO Studios — início">
       <img src="assets/logos/onezero-mark.svg" alt="" class="brand-mark">
       <span class="brand-name">ONEZERO <small>STUDIOS</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav" id="navigation">
-      <a href="#inicio">Início</a><a href="#estudio">O estúdio</a>
-      <a href="#projetos">Projetos</a><a href="#equipe">Equipe</a><a href="#contato">Contato</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir navegação" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+    <nav class="nav" id="navigation" aria-label="Navegação principal">
+      <a href="#estudio">Estúdio</a><a href="#projetos">Projetos</a><a href="#downloads">Downloads</a><a href="#equipe">Equipe</a><a href="#comunidade">Comunidade</a>
     </nav>
+    <a class="header-cta" href="#downloads">BAIXAR JOGO <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero" id="inicio">
-      <div class="hero-art" aria-hidden="true">
-        <div class="hero-grid"></div><div class="hero-orbit"></div>
-        <div class="hero-symbol">01</div>
-        <span class="floating-box box-one">?</span><span class="floating-box box-two">?</span>
-        <span class="floating-box box-three">?</span>
-        <span class="cursor-arrow">↗</span>
+      <div class="hero-noise"></div><div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> ESTÚDIO INDEPENDENTE · BRASIL</div>
+        <h1>IDEIAS QUE<br><em>GANHAM</em> VIDA<span>.</span></h1>
+        <p>Jogos, experiências e projetos digitais criados com curiosidade, dedicação e vontade de ir além.</p>
+        <div class="hero-actions"><a class="btn btn-white" href="#projetos">EXPLORAR PROJETOS <b>↗</b></a><a class="text-link" href="#estudio">CONHEÇA A ONEZERO <span>↓</span></a></div>
       </div>
-      <div class="hero-content">
-        <p class="eyebrow">ESTÚDIO INDEPENDENTE · DESENVOLVIMENTO DIGITAL</p>
-        <h1>O RECOMEÇO<span>.</span></h1>
-        <p class="hero-subtitle">Novas ideias. Grandes planos.</p>
-        <p class="hero-description">Criamos jogos, aplicativos e experiências digitais. Este é apenas o começo de algo maior.</p>
-        <a class="button button-light" href="#projetos">CONHEÇA NOSSOS PROJETOS <span>↗</span></a>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-cross cross-a">+</div><div class="hero-cross cross-b">+</div>
+        <div class="hero-zero">01</div><div class="hero-card"><img src="assets/racinglegacy-icon.webp" alt=""><span>ONEZERO ORIGINAL</span><strong>RACING<br>LEGACY</strong><small>ACELERE ALÉM DOS LIMITES</small></div>
+        <div class="hero-caption">CRIATIVIDADE <b>×</b> TECNOLOGIA <b>×</b> JOGO</div>
       </div>
-      <div class="hero-footer"><span>ONEZERO STUDIOS</span><span>DO ZERO ÀS POSSIBILIDADES.</span></div>
+      <div class="hero-bottom"><span>DO ZERO ÀS POSSIBILIDADES.</span><span>SCROLL PARA DESCOBRIR ↓</span></div>
     </section>
 
-    <section class="intro section" id="estudio">
-      <div class="section-label">01 / QUEM SOMOS</div>
-      <div><h2>Ideias ganham forma.<br><span>Possibilidades ganham vida.</span></h2>
-        <p>A OneZero Studios é um estúdio independente dedicado à criação e ao desenvolvimento de jogos, aplicativos e projetos digitais. Unimos criatividade, tecnologia e colaboração para transformar ideias em experiências.</p>
-      </div>
+    <section class="studio section" id="estudio">
+      <div class="section-kicker">01 <span>/</span> QUEM SOMOS</div>
+      <div class="studio-content"><h2>Pequenas ideias.<br><em>Grandes possibilidades.</em></h2><p>A ONEZERO Studios é um estúdio independente em construção. Nosso foco é transformar ideias em jogos e experiências digitais, aprendendo, experimentando e evoluindo a cada versão.</p><p class="muted">Cada projeto é uma oportunidade de testar algo novo — e cada atualização é mais um passo nessa jornada.</p></div>
+      <div class="studio-stamp"><span>01</span><small>DO ZERO<br>AO INFINITO</small></div>
     </section>
 
-    <section class="section projects" id="projetos">
-      <div class="section-heading"><div><div class="section-label">02 / PORTFÓLIO</div><h2>Projetos em construção.</h2></div><span class="heading-note">O QUE ESTAMOS CRIANDO</span></div>
-      <article class="project-card">
-        <div class="project-index">01</div><div class="project-info"><span class="status"><i></i> EM DESENVOLVIMENTO</span><h3>Projeto Automotivo</h3><p>Uma experiência de direção em desenvolvimento contínuo. Novidades e detalhes serão apresentados em breve.</p></div><div class="project-mark">01</div>
+    <section class="projects section" id="projetos">
+      <div class="section-head"><div><div class="section-kicker">02 <span>/</span> PROJETOS</div><h2>Em desenvolvimento<span>.</span></h2></div><p>Conheça o que estamos construindo<br>e acompanhe a evolução.</p></div>
+      <article class="game-card">
+        <div class="game-art"><div class="game-art-glow"></div><div class="game-art-lines"></div><img src="assets/racinglegacy-icon.webp" alt="Ícone de RacingLegacy"><span class="art-label">ONEZERO / GAME 001</span><span class="art-number">01</span></div>
+        <div class="game-info"><div class="status"><i></i> ALFA · EM DESENVOLVIMENTO</div><h3>Racing<span>Legacy</span></h3><p>Uma experiência de corrida arcade com personalização, desafios e modos de jogo. O projeto continua em desenvolvimento e pode apresentar falhas, mudanças e limitações.</p><div class="tag-row"><span>ANDROID</span><span>ARCADE</span><span>ALFA</span></div><a class="btn btn-outline" href="#downloads">VER DOWNLOADS <b>↗</b></a></div>
       </article>
-      <article class="project-card project-muted">
-        <div class="project-index">02</div><div class="project-info"><span class="status status-soon"><i></i> EM BREVE</span><h3>Novos projetos</h3><p>Outras ideias estão sendo exploradas. Acompanhe nossos canais para descobrir o que vem por aí.</p></div><div class="project-mark">?</div>
-      </article>
-      <p class="future-note">A área de downloads será ativada quando os jogos estiverem prontos para lançamento.</p>
+      <div class="coming-row"><span class="coming-index">02</span><div><small>EM EXPLORAÇÃO</small><h3>Próximas experiências</h3><p>Novas ideias estão sendo estudadas. Anúncios serão publicados quando houver novidades concretas.</p></div><span class="coming-mark">+</span></div>
     </section>
 
-    <section class="section team" id="equipe">
-      <div class="section-label">03 / PESSOAS POR TRÁS DOS PROJETOS</div>
-      <h2>Feito em conjunto.</h2>
-      <p class="team-copy">A OneZero é construída por pessoas que compartilham ideias, aprendem e desenvolvem juntas.</p>
-      <div class="team-placeholder"><span class="team-symbol">01</span><div><strong>Nossa equipe</strong><p>Os perfis dos integrantes e suas funções serão apresentados aqui.</p></div><span class="coming">APRESENTAÇÃO EM BREVE</span></div>
-    </section>
-
-    <section class="section updates">
-      <div class="updates-copy"><div class="section-label">04 / PRÓXIMOS CAPÍTULOS</div><h2>Tem muita coisa<br><span>por vir.</span></h2><p>Novos projetos, atualizações e anúncios serão publicados nos nossos canais oficiais.</p></div>
-      <div class="mystery-boxes" aria-label="Caixas representando novidades futuras"><div class="mystery-box">?</div><div class="mystery-box">?</div><div class="mystery-box">?</div></div>
-    </section>
-
-    <section class="section contact" id="contato">
-      <div class="section-label">05 / ACOMPANHE A ONEZERO</div><h2>Faça parte da jornada.</h2>
-      <p>Conheça nossos projetos e acompanhe cada novidade pelos canais oficiais.</p>
-      <div class="social-list">
-        <a href="https://www.instagram.com/onezero.0110/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><b>↗</b></a>
-        <a href="https://youtube.com/@onezeroestudio" target="_blank" rel="noopener noreferrer"><span>YouTube</span><b>↗</b></a>
-        <a href="https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f" target="_blank" rel="noopener noreferrer"><span>Canal do WhatsApp</span><b>↗</b></a>
-        <a href="https://onezeroofficial.netlify.app/" target="_blank" rel="noopener noreferrer"><span>Site anterior</span><b>↗</b></a>
+    <section class="downloads section" id="downloads">
+      <div class="section-kicker">03 <span>/</span> CENTRAL DE DOWNLOADS</div>
+      <div class="download-layout">
+        <div class="download-intro"><div class="download-icon"><img src="assets/racinglegacy-icon.webp" alt="Ícone de RacingLegacy"></div><div class="status"><i></i> VERSÃO ANDROID · ALFA</div><h2>Entre na<br><em>corrida.</em></h2><p>Baixe a versão Android de RacingLegacy. Leia os avisos antes de instalar: esta é uma versão de desenvolvimento, não uma versão final.</p><div class="download-stats"><div><strong id="downloadCount">—</strong><span>DOWNLOADS CONTABILIZADOS</span></div><div><strong>ANDROID</strong><span>PLATAFORMA DISPONÍVEL</span></div></div></div>
+        <div class="download-panel"><div class="panel-top"><span>RACINGLEGACY / ANDROID</span><span class="version-pill">ALFA</span></div><h3>RacingLegacy_.apk</h3><p class="file-meta">Pacote Android · <span id="apkSize">63 MB</span> · Arquivo fornecido pela ONEZERO</p><a class="btn btn-download is-pending" id="downloadButton" href="https://github.com/onezeroofficial0110-create/ONEZERO/releases" target="_blank" rel="noopener noreferrer" aria-disabled="true"><span class="download-arrow">↓</span><span id="downloadButtonText">DOWNLOAD EM PREPARAÇÃO<small>O APK SERÁ PUBLICADO NA ÁREA DE RELEASES</small></span><b>↗</b></a><div class="download-note"><span class="note-icon">i</span><p>RacingLegacy está em fase Alfa. O APK pode conter bugs, falhas, incompatibilidades e mudanças. Instale somente se compreender os riscos e confiar na origem. O usuário é responsável por manter cópias de segurança e proteger seu aparelho. A ONEZERO não garante funcionamento sem erros e não se responsabiliza por danos decorrentes de instalação, uso inadequado ou incompatibilidade do dispositivo, nos limites permitidos pela legislação aplicável.</p></div><div class="platform-row"><span>ANDROID <b>DISPONÍVEL</b></span><span>PC <b>AINDA NÃO OFICIAL</b></span></div><p class="pc-note">A versão oficial para PC ainda não foi lançada. Quem desejar experimentar a versão Android no computador poderá tentar um emulador Android compatível; o funcionamento não é garantido.</p></div>
       </div>
+      <div class="online-warning"><div class="warning-symbol">!</div><div><div class="warning-title">AVISO SOBRE O MODO ONLINE (LAN)</div><p>O modo online está em fase de desenvolvimento e utiliza conexão de rede local. Para jogar com outra pessoa, pode ser necessário compartilhar o endereço IP local do anfitrião. Compartilhe esse endereço somente com pessoas em quem você confia. <strong>Não publique IPs, dados de conexão ou informações da rede em vídeos, lives ou redes sociais.</strong></p><p>O modo pode apresentar bugs, desconexões e comportamento inesperado porque ainda está em desenvolvimento. Compartilhe o endereço somente com pessoas conhecidas e de confiança; não o mostre em vídeos, lives, capturas públicas ou redes sociais. A ONEZERO não recomenda expor endereços de rede e não se responsabiliza por consequências de compartilhamentos feitos pelos usuários.</p></div></div>
     </section>
+
+    <section class="team section" id="equipe">
+      <div class="section-kicker">04 <span>/</span> CRÉDITOS</div><div class="team-heading"><h2>Feito por pessoas.<br><em>Movido por ideias.</em></h2><p>Reconhecemos quem participa da criação e evolução dos projetos ONEZERO.</p></div>
+      <div class="credits-grid">
+        <article class="credit-person"><span class="credit-number">01</span><div><span class="credit-role">FUNDADOR · ADMINISTRAÇÃO</span><h3>Thayuan Vitor</h3><p>Primeiro fundador da ONEZERO. Atua na administração, estratégia e direção dos sistemas e projetos.</p></div></article>
+        <article class="credit-person"><span class="credit-number">02</span><div><span class="credit-role">CEO</span><h3>Otto Monteiro</h3><p>CEO da ONEZERO, com atuação na criação de sistemas e jogos e na coordenação da equipe.</p></div></article>
+        <article class="credit-person"><span class="credit-number">03</span><div><span class="credit-role">DIRETOR GERAL · ROTEIRISTA</span><h3>Ryan</h3><p>Idealizador da proposta de RacingLegacy, organiza ideias, roteiros e divulgação dos projetos.</p></div></article>
+        <article class="credit-person"><span class="credit-number">04</span><div><span class="credit-role">ESTRUTURA · MODELAGEM · PROGRAMAÇÃO</span><h3>Guilherme</h3><p>Contribui com estruturas de jogos, sites e aplicativos, modelagem e programação.</p></div></article>
+      </div>
+      <p class="credits-footnote">Créditos transcritos da tela de créditos e da documentação do projeto RacingLegacy fornecida pela equipe ONEZERO.</p>
+    </section>
+
+    <section class="community section" id="comunidade">
+      <div class="section-kicker">05 <span>/</span> COMUNIDADE</div><div class="community-head"><div><h2>Jogue. Avalie.<br><em>Converse com a gente.</em></h2><p>Seu feedback ajuda a encontrar problemas e decidir o que merece atenção nas próximas versões.</p></div><div class="community-side">FEEDBACK<br>DA COMUNIDADE <b>↘</b></div></div>
+      <div class="feedback-grid"><div class="rating-card"><span class="card-label">AVALIAÇÃO DO RACINGLEGACY</span><h3>Qual é a sua nota?</h3><p>Selecione de 1 a 5 estrelas. Nesta versão inicial, sua escolha fica salva somente neste navegador; ela ainda não representa uma média pública.</p><div class="stars" role="group" aria-label="Avalie de uma a cinco estrelas"><button type="button" data-rating="1" aria-label="1 estrela">★</button><button type="button" data-rating="2" aria-label="2 estrelas">★</button><button type="button" data-rating="3" aria-label="3 estrelas">★</button><button type="button" data-rating="4" aria-label="4 estrelas">★</button><button type="button" data-rating="5" aria-label="5 estrelas">★</button></div><div class="rating-message" id="ratingMessage" aria-live="polite">Sua avaliação ainda não foi selecionada.</div></div>
+        <div class="comments-card"><span class="card-label">COMENTÁRIOS E DISCUSSÕES</span><h3>Conte o que achou.</h3><p>Estamos organizando o espaço de comentários da ONEZERO usando as Discussões do GitHub. Para publicar, será necessário entrar com uma conta GitHub. Comentários poderão ser moderados pela equipe.</p><div class="comments-status"><span class="pulse"></span> DISCUSSÕES DO REPOSITÓRIO</div><a class="btn btn-outline" href="https://github.com/onezeroofficial0110-create/ONEZERO/discussions" target="_blank" rel="noopener noreferrer">ABRIR COMUNIDADE <b>↗</b></a></div></div>
+      <div class="community-links"><span>ACOMPANHE A ONEZERO</span><div class="social-list"><a href="https://www.instagram.com/onezero.0110/" target="_blank" rel="noopener noreferrer">INSTAGRAM <b>↗</b></a><a href="https://youtube.com/@onezeroestudio" target="_blank" rel="noopener noreferrer">YOUTUBE <b>↗</b></a><a href="https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f" target="_blank" rel="noopener noreferrer">CANAL WHATSAPP <b>↗</b></a></div></div>
+    </section>
+
+    <section class="closing"><div class="closing-mark">01</div><p>ONEZERO STUDIOS</p><h2>O começo é<br><em>só o começo.</em></h2><a href="#inicio" class="btn btn-white">VOLTAR AO TOPO <b>↑</b></a></section>
   </main>
-
-  <footer class="footer"><a class="footer-brand" href="#inicio"><img src="assets/logos/onezero-mark.svg" alt=""> ONEZERO STUDIOS</a><p>Do zero às possibilidades.</p><small>© <span id="year"></span> ONEZERO STUDIOS. Todos os direitos reservados.</small></footer>
-  <script src="js/script.js"></script>
+  <footer class="footer"><a class="footer-brand" href="#inicio"><img src="assets/logos/onezero-mark.svg" alt=""> ONEZERO <small>STUDIOS</small></a><p>Do zero às possibilidades.</p><div class="footer-bottom"><small>© <span id="year"></span> ONEZERO STUDIOS. TODOS OS DIREITOS RESERVADOS.</small><small>FEITO COM IDEIAS, TESTES E PERSISTÊNCIA.</small></div></footer>
+  <script src="js/site-config.js"></script><script src="js/script.js"></script>
 </body>
 </html>
