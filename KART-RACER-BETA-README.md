@@ -11,11 +11,14 @@ Esta atualização apresenta ONEZERO Kart Racer como o jogo em destaque no porta
 
 ## Arquivos do portal
 - `index.html`: página principal responsiva.
-- `onezero-portal.css`: identidade visual preta, grafite, branca e azul.
-- `onezero-portal.js`: menu, avaliação local e validação da Release antes de ativar downloads.
+- `onezero-portal.css`: identidade visual azul, branco e preto, com layout responsivo e fallback CSS inline.
+- `onezero-portal.js`: menu mobile e validação dos dois assets da Release antes de ativar downloads.
 - `onezero-portal-config.js`: canais sociais e identificador da Release esperada.
 - `kart-racer-manual.html`: manual online com 48 capítulos.
 - `kart-racer-termos.html` e `kart-racer-privacidade.html`: minutas para revisão.
+- `kart-racer-downloads.html`: instruções de instalação e conferência SHA-256.
+- `kart-racer-suporte.html`: central de suporte, WhatsApp e links oficiais.
+- `assets/game/hero.webp`, `kart-blue.webp` e `kart-red.webp`: imagens extraídas dos assets reais do jogo.
 
 ## Canais oficiais
 - YouTube: https://youtube.com/@onezeroestudio
@@ -34,4 +37,4 @@ Esta atualização apresenta ONEZERO Kart Racer como o jogo em destaque no porta
 2. Revisar os termos e a política de privacidade.
 3. Testar a build Windows e o APK em dispositivos reais.
 4. Criar a Release `v0.4.3-beta` com os dois anexos oficiais.
-5. Só então mudar `downloadsReady` para `true` em `onezero-portal-config.js`.
+5. Depois da validação, criar a Release `v0.4.3-beta` com `pc.onezero.exe` e `onezero.apk`. A configuração já está preparada para procurar essa tag e só habilitar os botões quando encontrar os dois arquivos exatos.
