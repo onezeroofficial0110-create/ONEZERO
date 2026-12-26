@@ -1,0 +1,32 @@
+{
+  "game": "ONEZERO Kart Racer",
+  "version": "0.4.3 Beta",
+  "engine": "Godot 4.5",
+  "project_source": {
+    "file": "ONEZERO_Kart_Racer_0.4.3_beta_ajustes.zip",
+    "bytes": 9126720,
+    "sha256": "161d71b6022c88209850865a6dc0d2b385bd04249f94d3592bd4034cb73aef98"
+  },
+  "windows": {
+    "file": "pc.onezero.exe",
+    "bytes": 103202304,
+    "format": "PE32+ x86-64",
+    "sha256": "9c760e65da545a8e61efd9d0375094249c94bb65242ac1ac40f609de276150e4"
+  },
+  "android": {
+    "file": "onezero.apk",
+    "bytes": 73911985,
+    "format": "APK; armeabi-v7a and arm64-v8a",
+    "sha256": "c8044543e90ae3ebd0fe223750a3e3a736608d794cb288b0d4b4543b1b49d5a4"
+  },
+  "validation": {
+    "zip_integrity": "passed",
+    "apk_jar_signature": "jarsigner verification passed; signer is self-signed Godot certificate; Android v2/v3 signature not verified",
+    "windows_runtime": "not executed in this environment",
+    "android_runtime": "not installed on physical device",
+    "godot_runtime": "not available in this environment",
+    "online_server": "not configured; ServerConfig.URL is empty",
+    "minimum_system_requirements": "not established by hardware testing"
+  },
+  "release_status": "Beta files supplied and packaged locally; not yet published as GitHub Release assets."
+}
