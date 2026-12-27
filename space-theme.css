@@ -1,0 +1,16 @@
+/* ONEZERO / camada espacial compartilhada */
+html{background:#030610!important}
+body{background:transparent!important}
+.oz-space-field{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:
+ radial-gradient(ellipse at 16% 18%,rgba(32,83,150,.22),transparent 38%),
+ radial-gradient(ellipse at 84% 30%,rgba(75,47,133,.18),transparent 34%),
+ radial-gradient(ellipse at 52% 92%,rgba(20,74,120,.18),transparent 42%),
+ linear-gradient(145deg,#030610 0%,#050a17 48%,#02040b 100%)}
+.oz-space-field:before,.oz-space-field:after{content:"";position:absolute;inset:-20%;background-repeat:repeat;pointer-events:none}
+.oz-space-field:before{opacity:.48;background-image:radial-gradient(1px 1px at 14% 22%,#fff 45%,transparent 70%),radial-gradient(1px 1px at 73% 31%,#a9cfff 45%,transparent 70%),radial-gradient(1.5px 1.5px at 48% 76%,#fff 45%,transparent 70%),radial-gradient(1px 1px at 91% 83%,#d8c9ff 45%,transparent 70%);background-size:260px 230px,370px 310px,440px 390px,330px 290px;animation:oz-star-drift 90s linear infinite}
+.oz-space-field:after{opacity:.22;filter:blur(28px);background:radial-gradient(ellipse at 30% 45%,rgba(36,105,190,.38),transparent 34%),radial-gradient(ellipse at 72% 65%,rgba(111,72,177,.30),transparent 30%);animation:oz-nebula 26s ease-in-out infinite alternate}
+@keyframes oz-star-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(2%,1.5%,0)}}
+@keyframes oz-nebula{from{transform:scale(1) translateX(-1%);opacity:.15}to{transform:scale(1.08) translateX(1%);opacity:.3}}
+.oz-donation-mark{width:42px;height:42px;display:grid;place-items:center;margin:0 0 17px;border:1px solid rgba(126,177,255,.48);border-radius:12px;background:linear-gradient(145deg,rgba(56,111,184,.22),rgba(255,255,255,.035));color:#a9ceff;box-shadow:inset 0 0 22px rgba(67,132,216,.10),0 8px 24px #0005}
+.oz-donation-mark svg{width:21px;height:21px;display:block}
+@media(prefers-reduced-motion:reduce){.oz-space-field:before,.oz-space-field:after{animation:none!important}}
