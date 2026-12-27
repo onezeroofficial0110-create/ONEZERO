@@ -1,6 +1,6 @@
 # ONEZERO Kart Racer 0.4.3 Beta — Portal e documentação
 
-Esta atualização apresenta ONEZERO Kart Racer como o jogo em destaque no portal ONEZERO Studio. O projeto anterior RacingLegacy continua no histórico do repositório e não deve ser confundido com esta Beta.
+Esta atualização apresenta ONEZERO Kart Racer como o jogo em destaque no portal ONEZERO Studio. A publicação atual é dedicada ao ONEZERO Kart Racer. Downloads de jogos anteriores não fazem parte do portal atual.
 
 ## Estado da publicação
 - O portal e o manual online descrevem a versão 0.4.3 Beta.

@@ -2,7 +2,7 @@
 
 ## 1. Downloads contabilizados
 
-O botão baixa `downloads/RacingLegacy.apk` enquanto não existir uma GitHub Release pública com o APK.
+Os downloads do jogo antigo foram desativados. Não reutilize `RacingLegacy.apk` nem publique instaladores antigos. Configure uma nova Release somente quando os arquivos atuais do ONEZERO Kart Racer estiverem aprovados e testados.
 
 Para a contagem pública:
 1. Confirme o repositório em `js/site-config.js`.

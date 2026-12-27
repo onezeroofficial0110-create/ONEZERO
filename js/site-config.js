@@ -1,5 +1,1 @@
-window.ONEZERO_CONFIG = {
-  githubRepo: "onezeroofficial0110-create/ONEZERO",
-  releaseAssetName: "RacingLegacy_.apk",
-  discussionsUrl: "https://github.com/onezeroofficial0110-create/ONEZERO/discussions"
-};
+window.ONEZERO_CONFIG = {\n  githubRepo: "onezeroofficial0110-create/ONEZERO",\n  releaseAssetName: "",\n  downloadsEnabled: false,\n  supportEmail: "onezeroofficial0110@gmail.com",\n  discussionsUrl: "https://github.com/onezeroofficial0110-create/ONEZERO/discussions"\n};\n
