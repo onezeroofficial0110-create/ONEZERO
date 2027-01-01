@@ -49,8 +49,24 @@ footer{border-top:1px solid #ffffff20;padding:23px;text-align:center;color:#8491
 @media(max-width:560px){.wrap{padding-top:48px}.system{min-height:1030px;margin-top:38px;border-radius:20px}.system-label{left:18px;top:18px}.sun{width:112px;height:112px;top:50%}.sun strong{font-size:15px}.orbit.one{width:230px;height:150px}.orbit.two{width:320px;height:250px}.orbit.three{width:420px;height:340px}.member{width:calc(50% - 25px)}.member .bubble{padding:12px}.member .planet{width:34px;height:34px}.member h2{font-size:13px}.member p{font-size:10px}.member.thayuan{left:14px;top:8%}.member.otto{right:14px;top:8%}.member.ryan{left:14px;bottom:7%}.member.guilherme{right:14px;bottom:7%}.social{padding:20px}.social-links a{padding:9px 10px}}
 @media(prefers-reduced-motion:no-preference){.wrap>*{animation:rise .75s cubic-bezier(.22,1,.36,1) both}.wrap>*:nth-child(2){animation-delay:.08s}.wrap>*:nth-child(3){animation-delay:.15s}.member{animation:float 7s ease-in-out infinite}.member.otto{animation-delay:-2s}.member.ryan{animation-delay:-4s}.member.guilherme{animation-delay:-6s}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -7px}}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ONEZERO SPACE / unified glass system */
+:root{--bg:#030610;--blue:#75c7ff;--line:rgba(150,195,255,.24);--muted:#c0d0e6;--panel:rgba(7,18,35,.62)}
+body{background:#030610}
+.backdrop{background:linear-gradient(180deg,rgba(3,7,16,.38),rgba(3,7,16,.62) 55%,rgba(3,6,16,.91) 100%)}
+.stars{opacity:.42}
+header{background:rgba(4,12,25,.32);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom-color:rgba(148,195,255,.22)}
+.brand span{color:#9fc9f6}
+nav a{color:#d3e3f8}
+.system{border-color:rgba(125,190,255,.38);background:radial-gradient(ellipse at 50% 48%,rgba(31,91,153,.38),transparent 46%),linear-gradient(135deg,rgba(9,28,53,.72),rgba(4,11,25,.70));backdrop-filter:blur(22px) saturate(135%);-webkit-backdrop-filter:blur(22px) saturate(135%);box-shadow:0 28px 100px #0008,inset 0 1px #ffffff1c,0 0 55px rgba(51,130,218,.10)}
+.member .bubble{background:linear-gradient(145deg,rgba(25,51,82,.84),rgba(5,15,30,.78));border-color:rgba(142,197,255,.38);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.member .bubble:before{background:#142b48;border-color:rgba(142,197,255,.38)}
+.social{border-color:rgba(142,195,255,.30);background:linear-gradient(135deg,rgba(18,49,83,.50),rgba(5,14,29,.58));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 55px #0005}
+.social-links a{border-color:rgba(145,199,255,.28);background:rgba(113,169,236,.08);backdrop-filter:blur(10px)}
+footer{border-color:rgba(148,195,255,.2);color:#a8bad3}
+
 </style>
-<link rel="stylesheet" href="social-links.css?v=1"></head>
+<link rel="stylesheet" href="social-links.css?v=1"><link rel="stylesheet" href="space-theme.css?v=2"></head>
 <body>
 <video class="sky" aria-hidden="true" autoplay muted loop playsinline preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/0bf7409c-9fa2-4bef-a49d-34903dcc91ad.png" src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/4b73c700-3112-4c07-bd48-0af2893dff7c.mp4"></video>
 <div class="backdrop"></div><div class="stars"></div>
