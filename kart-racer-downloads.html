@@ -16,16 +16,88 @@ main{width:min(940px,calc(100% - 40px));margin:auto;padding:36px 0 55px}.eyebrow
 footer{position:relative;z-index:1;width:min(940px,calc(100% - 40px));margin:30px auto 0;padding:18px 0 28px;border-top:1px solid #ffffff20;color:#a8b6cc;text-align:center;font-size:10px}
 @media(max-width:650px){.modal{padding:6px;align-items:flex-start}.modal-card{width:calc(100vw - 12px);max-height:calc(100dvh - 12px);padding:12px;border-radius:14px}.guide-image{max-height:calc(100dvh - 150px)}.guide-preview-image{max-height:none}.bar{height:62px}.bar-inner,main,footer{width:calc(100% - 30px)}main{padding-top:27px}.steps,.modal-steps{grid-template-columns:1fr}.step{display:grid;grid-template-columns:110px 1fr;align-items:stretch}.step h3{min-height:unset;padding:12px}.step-body{min-height:112px;margin:7px}.modal-card{padding:15px}.modal-steps article{text-align:left}.guide-head{display:block}.guide-head span{display:block;margin-top:6px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Android installation guide — crisp responsive text, no compressed screenshot. */
+.guide{margin-top:32px;padding:clamp(16px,2.6vw,24px);border:1px solid rgba(137,192,255,.25);border-radius:20px;background:linear-gradient(135deg,rgba(7,19,38,.76),rgba(5,12,27,.67));backdrop-filter:blur(16px) saturate(130%);-webkit-backdrop-filter:blur(16px) saturate(130%);box-shadow:0 20px 55px #0005}
+.guide-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.guide-head h2{font-size:clamp(20px,2.5vw,24px);margin:5px 0 0;letter-spacing:-.04em;color:#f4f8ff}.guide-head span{font-size:11px;color:#b9cce5}
+.guide-intro{padding:14px 16px;margin-bottom:14px;border:1px solid rgba(92,190,255,.32);border-left:3px solid #4fbaff;border-radius:12px;background:rgba(12,39,68,.55)}
+.guide-intro strong{display:block;color:#eaf5ff;font-size:14px;margin-bottom:5px}.guide-intro p{margin:0;color:#c9d8eb;font-size:13px;line-height:1.65}
+.guide-text-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.guide-text-step{min-width:0;padding:15px;border:1px solid rgba(96,174,244,.3);border-radius:15px;background:linear-gradient(155deg,rgba(13,39,72,.82),rgba(5,16,33,.88));box-shadow:inset 0 1px #ffffff12,0 10px 28px #0003}
+.guide-text-step-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}.guide-text-step-head h3{margin:2px 0 0;color:#f4f8ff;font-size:clamp(14px,1.5vw,16px);line-height:1.4;letter-spacing:-.02em}
+.guide-step-index{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#36aaff,#1161cb);box-shadow:0 4px 14px #1388ff45;color:#fff;font-weight:900;font-size:14px}
+.guide-text-step>p{color:#d0deef;font-size:13px;line-height:1.7;margin:10px 0}.guide-text-step>p strong{color:#fff}
+.android-dialog{display:flex;flex-direction:column;gap:8px;padding:13px 12px;margin:13px 0;border:1px solid rgba(164,203,255,.30);border-radius:12px;background:linear-gradient(150deg,#263749,#172537);box-shadow:inset 0 1px #ffffff0b}
+.android-dialog-title{color:#fff;font-size:12px;line-height:1.45;text-align:center}.android-dialog-copy{color:#e2e8f0;font-size:11px;line-height:1.55;text-align:center}
+.android-choice{padding:9px 8px;text-align:center;border:1px solid rgba(226,237,255,.23);border-radius:8px;background:#d9e7f8;color:#101d2b;font-size:12px;font-weight:800}
+.android-choice-highlight{border:2px solid #ffe600;background:#f8fafc}.android-choice-verified{border:2px solid #75c4ff;background:#e4f3ff}.android-choice-muted{background:#c8d5e4;color:#334155}
+.guide-step-note{padding:11px 12px;border:1px solid rgba(95,183,255,.2);border-radius:10px;background:rgba(7,28,53,.58);color:#d1e1f2!important;font-size:12px!important}
+.android-installed{margin:14px 0;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:7px;border:1px solid rgba(93,176,255,.3);border-radius:12px;background:radial-gradient(ellipse at 50% 20%,rgba(27,110,192,.28),transparent 70%),#08172c;color:#f5f9ff}
+.android-app-icon{width:55px;height:55px;display:grid;place-items:center;border-radius:15px;border:1px solid #ffffff30;background:linear-gradient(140deg,#f04b31,#ba142a 50%,#092c6f);box-shadow:0 5px 18px #0005;font-size:17px;font-weight:900;letter-spacing:.05em}
+.android-installed>strong{font-size:13px}.android-check{width:33px;height:33px;display:grid;place-items:center;border-radius:50%;background:#16bd59;color:white;font-size:22px;font-weight:900}.android-installed>b{font-size:13px}.android-open{padding:8px 24px;border-radius:999px;background:#16bb4e;color:white;font-size:12px;font-weight:900;box-shadow:0 4px 12px #16bb4e45}
+.guide-security-footer{margin-top:14px;padding:14px 16px;border:1px solid rgba(102,187,255,.3);border-radius:12px;background:rgba(6,26,49,.62)}
+.guide-security-footer strong{color:#f1f7ff;font-size:13px}.guide-security-footer p{margin:5px 0 0;color:#c6d7eb;font-size:12px;line-height:1.65}
+.guide-warning{margin-top:12px;padding:12px 14px;border:1px solid #d8a82966;border-radius:10px;background:#c88b171c;color:#f7df9e;font-size:12px;line-height:1.65}
+@media(max-width:900px){.guide-text-steps{grid-template-columns:1fr}.guide-text-step{padding:17px}.guide-text-step-head h3{font-size:16px}.guide-text-step>p{font-size:14px}.android-dialog-title{font-size:13px}.android-dialog-copy{font-size:12px}.android-choice{font-size:13px}.guide-step-note{font-size:13px!important}}
+@media(max-width:650px){.guide{padding:14px;border-radius:16px}.guide-head{display:block}.guide-head span{display:block;margin-top:7px}.guide-intro{padding:13px}.guide-intro p{font-size:13px}.guide-text-step{padding:15px}.guide-text-step-head h3{font-size:15px}.android-dialog{padding:12px}.guide-security-footer p{font-size:12px}}
+
 </style></head>
 <body>
 <video class="sky" aria-hidden="true" autoplay muted loop playsinline preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/0bf7409c-9fa2-4bef-a49d-34903dcc91ad.png"><source src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/4b73c700-3112-4c07-bd48-0af2893dff7c.mp4" type="video/mp4"></video><div class="veil"></div>
 <header class="bar"><div class="bar-inner"><a class="brand" href="index.html"><img src="assets/logos/onezero-mark.svg?v=20270101-hqview" alt="" width="34" height="34">ONEZERO</a><a href="kart-racer-jogo.html">Voltar ao jogo ↗</a></div></header>
 <main><div class="eyebrow">ONEZERO STUDIO / RACING LEGACY</div><h1 class="title">Downloads oficiais.</h1><p class="lead">Central de distribuição do Racing Legacy. Os arquivos só serão liberados quando a versão correta estiver publicada e validada.</p>
-<section class="guide" id="android-guide"><div class="guide-head"><div><div class="eyebrow">GUIA RÁPIDO</div><h2>Como instalar no Android</h2></div><span>Tutorial ilustrado — três etapas</span></div><img class="guide-preview-image" src="assets/game/racing-legacy-android-guide.webp?v=20270101-original-display-v2" alt="Imagem oficial com as três etapas para instalar Racing Legacy no Android" width="1280" height="960" loading="eager" fetchpriority="high" decoding="async" sizes="(max-width: 650px) calc(100vw - 70px), 900px" title="Toque para ampliar e ler as instruções" role="button" tabindex="0"><div class="guide-warning">Importante: esta prévia não libera nem inicia um download. O APK ainda não foi publicado nesta central.</div></section><section class="status" id="download-status"><div class="status-label">DISTRIBUIÇÃO BETA EM PREPARAÇÃO</div><h2>Estamos preparando os instaladores.</h2><p>Os links antigos foram retirados para evitar que alguém instale uma versão incorreta. No momento, ainda não existe um APK ou instalador ativo nesta página.</p><div class="notice">Por segurança, utilize somente arquivos publicados nos canais oficiais da ONEZERO. Um aviso do Play Protect não substitui a verificação da origem do arquivo.</div><div class="actions"><button class="btn primary" id="openGuide" type="button">Ver guia de instalação Android</button><a class="btn" href="kart-racer-novidades.html">Acompanhar novidades</a><a class="btn" href="kart-racer-suporte.html">Central de suporte</a></div></section>
+<section class="guide" id="android-guide">
+  <div class="guide-head">
+    <div><div class="eyebrow">GUIA RÁPIDO</div><h2>Como instalar no Android</h2></div>
+    <span>Três etapas · texto legível em qualquer tela</span>
+  </div>
+  <div class="guide-intro">
+    <strong>Sobre o aviso do Play Protect</strong>
+    <p>O Play Protect pode exibir um aviso quando um aplicativo ainda não foi analisado pelo Google. Esse aviso, por si só, não confirma que o arquivo é seguro.</p>
+  </div>
+  <div class="guide-text-steps">
+    <article class="guide-text-step">
+      <div class="guide-text-step-head"><span class="guide-step-index">1</span><h3>Entenda a opção “Instalar sem análise”</h3></div>
+      <p>Quando o Android informa que o app ainda não foi analisado, ele pode apresentar opções para verificar, instalar ou cancelar.</p>
+      <div class="android-dialog">
+        <strong class="android-dialog-title">Este app ainda não foi analisado pelo Play Protect.</strong>
+        <span class="android-dialog-copy">Para proteger seu dispositivo e seus dados, envie este app ao Google para uma verificação de segurança.</span>
+        <div class="android-choice android-choice-highlight">Instalar sem análise</div>
+        <div class="android-choice">Verificar app</div>
+        <div class="android-choice android-choice-muted">Não instalar app</div>
+      </div>
+      <p class="guide-step-note">A opção “Instalar sem análise” permite continuar sem a verificação do Play Protect. Só considere continuar quando tiver confirmado que o APK veio de uma fonte oficial e confiável. Na dúvida, não instale.</p>
+    </article>
+    <article class="guide-text-step">
+      <div class="guide-text-step-head"><span class="guide-step-index">2</span><h3>Use “Verificar app” para checar o aplicativo</h3></div>
+      <p>Para solicitar a análise do Google, toque em <strong>Verificar app</strong> e aguarde o resultado do Play Protect.</p>
+      <div class="android-dialog">
+        <strong class="android-dialog-title">Mais detalhes</strong>
+        <span class="android-dialog-copy">Escolha a verificação para que o Google analise o aplicativo antes de continuar.</span>
+        <div class="android-choice android-choice-verified">Verificar app</div>
+        <div class="android-choice android-choice-muted">Não instalar app</div>
+      </div>
+      <p class="guide-step-note">Se a verificação permitir a instalação, siga as instruções apresentadas pelo Android. “Não instalar app” cancela a instalação.</p>
+    </article>
+    <article class="guide-text-step">
+      <div class="guide-text-step-head"><span class="guide-step-index">3</span><h3>Finalize e abra o jogo</h3></div>
+      <div class="android-installed">
+        <div class="android-app-icon">RL</div>
+        <strong>Racing Legacy</strong>
+        <span class="android-check">✓</span>
+        <b>Instalado</b>
+        <span class="android-open">Abrir</span>
+      </div>
+      <p class="guide-step-note">Quando a instalação terminar, o Racing Legacy ficará disponível no celular. Toque em <strong>Abrir</strong> para iniciar o jogo.</p>
+    </article>
+  </div>
+  <div class="guide-security-footer">
+    <strong>Importante para sua segurança</strong>
+    <p>O aviso de aplicativo não analisado, por si só, não confirma que o arquivo é seguro. Baixe somente de uma fonte oficial da ONEZERO e não instale APKs de origem desconhecida.</p>
+  </div>
+  <div class="guide-warning">O APK ainda não foi publicado nesta central. Este guia é informativo e não inicia nem libera um download.</div>
+</section><section class="status" id="download-status"><div class="status-label">DISTRIBUIÇÃO BETA EM PREPARAÇÃO</div><h2>Estamos preparando os instaladores.</h2><p>Os links antigos foram retirados para evitar que alguém instale uma versão incorreta. No momento, ainda não existe um APK ou instalador ativo nesta página.</p><div class="notice">Por segurança, utilize somente arquivos publicados nos canais oficiais da ONEZERO. Um aviso do Play Protect não substitui a verificação da origem do arquivo.</div><div class="actions"><a class="btn primary" href="#android-guide">Ver guia de instalação Android</a><a class="btn" href="kart-racer-novidades.html">Acompanhar novidades</a><a class="btn" href="kart-racer-suporte.html">Central de suporte</a></div></section>
 
 <section class="oz-social" aria-label="Redes sociais oficiais da ONEZERO"><div class="oz-social-copy"><strong>ONEZERO / CONECTE-SE</strong><span>Acompanhe projetos, atualizações e comunicados.</span></div><div class="oz-social-list"><a class="oz-social-link" href="https://www.instagram.com/onezero.0110/" target="_blank" rel="noopener noreferrer"><img src="assets/social/instagram.svg" alt="" width="17" height="17">Instagram</a><a class="oz-social-link" href="https://youtube.com/@onezeroestudio" target="_blank" rel="noopener noreferrer"><img src="assets/social/youtube.svg" alt="" width="17" height="17">YouTube</a><a class="oz-social-link" href="https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f" target="_blank" rel="noopener noreferrer"><img src="assets/social/whatsapp.svg" alt="" width="17" height="17">WhatsApp</a><a class="oz-social-link" href="https://discordapp.com/channels/1580391326518738946/1580391329341644862" target="_blank" rel="noopener noreferrer"><img src="assets/social/discord.svg" alt="" width="17" height="17">Discord</a><a class="oz-social-link" href="https://github.com/onezeroofficial0110-create/ONEZERO" target="_blank" rel="noopener noreferrer"><img src="assets/social/github.svg" alt="" width="17" height="17">GitHub</a></div></section>
 </main><footer>ONEZERO STUDIO · RACING LEGACY · CENTRAL DE DOWNLOADS</footer>
-<div class="modal" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><div class="modal-top"><h2 id="modalTitle">Guia de instalação Android</h2><button class="close" id="closeGuide" type="button" aria-label="Fechar">×</button></div><p class="timer">Este guia aparece automaticamente quando você entra pelo botão de downloads. A imagem fica aberta até você fechar. Toque nela para ampliar.</p><img class="guide-image" id="guideImage" src="assets/game/racing-legacy-android-guide.webp?v=20270101-original-display-v2" alt="Tutorial ilustrado com as três etapas para instalar Racing Legacy no Android" decoding="async" title="Toque para ampliar ou reduzir"><p class="modal-note">O guia permanece disponível durante a preparação. O APK ainda não foi publicado nesta central; quando o instalador oficial for liberado, o download será ativado e estas instruções continuarão visíveis.</p></div></div>
-<script>
-(()=>{const modal=document.getElementById('guideModal'),open=document.getElementById('openGuide'),close=document.getElementById('closeGuide'),guideImage=document.getElementById('guideImage'),preview=document.querySelector('.guide-preview-image');function hide(){guideImage.classList.remove('zoomed');modal.classList.remove('open')}function show(){modal.classList.add('open');close.focus()}guideImage.addEventListener('click',()=>guideImage.classList.toggle('zoomed'));preview.addEventListener('click',show);preview.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});open.addEventListener('click',show);if(location.hash==='#android-guide'){show();}close.addEventListener('click',hide);modal.addEventListener('click',e=>{if(e.target===modal)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))hide()})})();
-</script></body></html>
+</body></html>
