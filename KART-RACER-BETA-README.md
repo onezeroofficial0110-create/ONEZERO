@@ -21,7 +21,7 @@ Esta atualização apresenta ONEZERO Kart Racer como o jogo em destaque no porta
 - `assets/game/hero.webp`, `kart-blue.webp` e `kart-red.webp`: imagens extraídas dos assets reais do jogo.
 
 ## Canais oficiais
-- YouTube: https://youtube.com/@onezeroestudio
+- YouTube: https://youtube.com/@onezeroofcial?si=zly-rhYouXdNS4HM
 - Instagram: https://www.instagram.com/onezero.0110/
 - WhatsApp: https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f
 - Discord: o código contém um link interno para canal, não um convite público.
