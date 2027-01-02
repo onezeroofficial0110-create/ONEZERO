@@ -58,5 +58,7 @@ h1{position:absolute;left:calc(.6 * var(--u));right:calc(-.6 * var(--u));top:cal
 (()=>{const root=document.documentElement;if(!root.classList.contains('intro'))return;let started=false,finished=false;const last=document.querySelector('.cta .btn:last-child');const finish=()=>{if(finished)return;finished=true;root.classList.remove('intro','intro-play');if(window.__introFailsafe)clearTimeout(window.__introFailsafe);clearTimeout(fallback)};const fallback=setTimeout(finish,3000);last.addEventListener('animationend',e=>{if(e.target===last)finish()});const start=()=>{if(started||finished)return;started=true;requestAnimationFrame(()=>requestAnimationFrame(()=>root.classList.add('intro-play')))};const ready=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();Promise.race([ready,new Promise(resolve=>setTimeout(resolve,700))]).then(start)})();
 </script>
 
+<div class="counterapi" ns="onezeroofficial0110-create.github.io" action="view" key="site-total" invisible="true" aria-hidden="true"></div>
+<script async src="https://counterapi.com/c.js?ns=onezeroofficial0110-create.github.io"></script>
 </body>
 </html>
