@@ -99,18 +99,34 @@ footer{position:relative;z-index:1;width:min(940px,calc(100% - 40px));margin:30p
   </div>
   <div class="guide-warning">O APK ainda não foi publicado nesta central. Este guia é informativo e não inicia nem libera um download.</div>
 </section><section class="status" id="download-status">
-<div class="status-label">DISTRIBUIÇÃO BETA · TESTES EM ANDAMENTO</div>
-<h2>Racing Legacy está em preparação.</h2>
-<p>O APK de Android já foi recebido pela equipe e está em fase de validação. O download público será liberado somente depois que os testes forem concluídos e a versão for aprovada para distribuição.</p>
+<div class="status-label">DISTRIBUIÇÃO OFICIAL · VERSÃO ALFA</div>
+<h2>Racing Legacy — download Android.</h2>
+<p>Já existe uma versão alfa publicada no espaço oficial de versões da ONEZERO. O botão abaixo inicia o download do APK publicado no GitHub; a página de versão contém os detalhes e o histórico do lançamento.</p>
 <div class="platform-grid" aria-label="Disponibilidade por plataforma">
-<article class="platform-card platform-android"><span class="platform-tag">EM TESTES</span><h3>Android</h3><p>APK recebido · validação antes da publicação.</p><span class="platform-state">Download após os testes.</span></article>
+<article class="platform-card platform-android"><span class="platform-tag">DISPONÍVEL</span><h3>Android</h3><p>Versão alfa v0.1.0 · arquivo APK publicado em 8 de dezembro de 2026.</p><span class="platform-state">Download disponível · instalação por APK.</span></article>
 <article class="platform-card"><span class="platform-tag">PLANEJADO</span><h3>Windows / PC</h3><p>Versão para computador ainda em preparação.</p><span class="platform-state">Lançamento posterior.</span></article>
 <article class="platform-card"><span class="platform-tag">PLANEJADO</span><h3>Linux e outros sistemas</h3><p>Compatibilidade e pacotes serão avaliados depois.</p><span class="platform-state">Lançamento posterior.</span></article>
 </div>
-<div class="download-stats" aria-label="Estatísticas de downloads"><div><strong>—</strong><span>Downloads totais</span></div><div><strong>—</strong><span>Versão pública</span></div><p>O contador global será ativado quando o serviço de contagem estiver conectado. Visitas à página não serão contadas como downloads.</p></div>
-<div class="notice">O arquivo recebido ainda não está disponível para download público. Não instale APKs enviados por terceiros. A liberação acontecerá somente após a validação final.</div>
-<div class="actions"><a class="btn" href="#android-guide">Ver guia de instalação Android</a><a class="btn" href="kart-racer-novidades.html">Acompanhar novidades</a><a class="btn" href="kart-racer-suporte.html">Central de suporte</a></div>
+<div class="download-stats" aria-label="Estatísticas da versão alfa"><div><strong id="release-download-count">6</strong><span>Downloads registrados pelo GitHub</span></div><div><strong>v0.1.0-alpha</strong><span>Versão publicada</span></div><p>O número é atualizado a partir da contagem de downloads do arquivo anexado à versão oficial. Ele representa downloads registrados pelo GitHub, não instalações concluídas.</p></div>
+<div class="actions">
+<a class="btn primary" href="https://github.com/onezeroofficial0110-create/ONEZERO/releases/download/v0.1.0-alpha/RacingLegacy_.apk" download>Baixar Racing Legacy para Android ↗</a>
+<a class="btn" href="https://github.com/onezeroofficial0110-create/ONEZERO/releases/tag/v0.1.0-alpha" target="_blank" rel="noopener noreferrer">Ver versão, descrição e arquivo ↗</a>
+<a class="btn" href="#android-guide">Ver instruções de instalação</a>
+</div>
+<div class="notice"><strong>Importante:</strong> este download é da versão alfa v0.1.0 publicada anteriormente. Um APK mais recente foi recebido pela equipe e continua separado, em validação; ele ainda não foi publicado nesta página. A versão alfa pode conter erros e incompatibilidades. Instale somente se aceitar testar uma versão experimental.</div>
 </section>
+<script>
+(async()=>{
+  const counter=document.getElementById('release-download-count');
+  try{
+    const response=await fetch('https://api.github.com/repos/onezeroofficial0110-create/ONEZERO/releases/tags/v0.1.0-alpha',{headers:{'Accept':'application/vnd.github+json'}});
+    if(!response.ok) return;
+    const release=await response.json();
+    const asset=(release.assets||[]).find(item=>item.name==='RacingLegacy_.apk');
+    if(asset&&Number.isFinite(asset.download_count)) counter.textContent=asset.download_count.toLocaleString('pt-BR');
+  }catch(_error){}
+})();
+</script>
 
 <section class="oz-social" aria-label="Redes sociais oficiais da ONEZERO"><div class="oz-social-copy"><strong>ONEZERO / CONECTE-SE</strong><span>Acompanhe projetos, atualizações e comunicados.</span></div><div class="oz-social-list"><a class="oz-social-link" href="https://www.instagram.com/onezero.0110/" target="_blank" rel="noopener noreferrer"><img src="assets/social/instagram.svg" alt="" width="17" height="17">Instagram</a><a class="oz-social-link" href="https://youtube.com/@onezeroofcial?si=zly-rhYouXdNS4HM" target="_blank" rel="noopener noreferrer"><img src="assets/social/youtube.svg" alt="" width="17" height="17">YouTube</a><a class="oz-social-link" href="https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f" target="_blank" rel="noopener noreferrer"><img src="assets/social/whatsapp.svg" alt="" width="17" height="17">WhatsApp</a><a class="oz-social-link" href="https://discordapp.com/channels/1580391326518738946/1580391329341644862" target="_blank" rel="noopener noreferrer"><img src="assets/social/discord.svg" alt="" width="17" height="17">Discord</a><a class="oz-social-link" href="https://github.com/onezeroofficial0110-create/ONEZERO" target="_blank" rel="noopener noreferrer"><img src="assets/social/github.svg" alt="" width="17" height="17">GitHub</a></div></section>
 </main><footer>ONEZERO STUDIO · RACING LEGACY · CENTRAL DE DOWNLOADS</footer>
