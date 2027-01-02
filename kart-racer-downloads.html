@@ -71,7 +71,7 @@ footer{position:relative;z-index:1;width:min(940px,calc(100% - 40px));margin:30p
     const response=await fetch('https://api.github.com/repos/onezeroofficial0110-create/ONEZERO/releases/tags/v0.1.0-alpha',{headers:{'Accept':'application/vnd.github+json'}});
     if(!response.ok) return;
     const release=await response.json();
-    const apkAssets=(release.assets||[]).filter(item=>/\\.apk$/i.test(item.name));
+    const apkAssets=(release.assets||[]).filter(item=>/\.apk$/i.test(item.name));
     const total=apkAssets.reduce((sum,item)=>sum+(Number(item.download_count)||0),0);
     counter.textContent=total.toLocaleString('pt-BR');
   }catch(_error){}
@@ -80,6 +80,5 @@ footer{position:relative;z-index:1;width:min(940px,calc(100% - 40px));margin:30p
 
 <section class="oz-social" aria-label="Redes sociais oficiais da ONEZERO"><div class="oz-social-copy"><strong>ONEZERO / CONECTE-SE</strong><span>Acompanhe projetos, atualizações e comunicados.</span></div><div class="oz-social-list"><a class="oz-social-link" href="https://www.instagram.com/onezero.0110/" target="_blank" rel="noopener noreferrer"><img src="assets/social/instagram.svg" alt="" width="17" height="17">Instagram</a><a class="oz-social-link" href="https://youtube.com/@onezeroofcial?si=zly-rhYouXdNS4HM" target="_blank" rel="noopener noreferrer"><img src="assets/social/youtube.svg" alt="" width="17" height="17">YouTube</a><a class="oz-social-link" href="https://whatsapp.com/channel/0029Vb92mQNBPzjgUN1Zkb1f" target="_blank" rel="noopener noreferrer"><img src="assets/social/whatsapp.svg" alt="" width="17" height="17">WhatsApp</a><a class="oz-social-link" href="https://discordapp.com/channels/1580391326518738946/1580391329341644862" target="_blank" rel="noopener noreferrer"><img src="assets/social/discord.svg" alt="" width="17" height="17">Discord</a><a class="oz-social-link" href="https://github.com/onezeroofficial0110-create/ONEZERO" target="_blank" rel="noopener noreferrer"><img src="assets/social/github.svg" alt="" width="17" height="17">GitHub</a></div></section>
 </main><footer>ONEZERO STUDIO · RACING LEGACY · CENTRAL DE DOWNLOADS</footer>
-<div class="counterapi" ns="onezeroofficial0110-create.github.io" action="view" key="site-total" invisible="true" aria-hidden="true"></div>
 <script async src="https://counterapi.com/c.js?ns=onezeroofficial0110-create.github.io"></script>
 </body></html>
